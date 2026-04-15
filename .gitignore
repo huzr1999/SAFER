@@ -1,0 +1,25 @@
+results/**
+models/**
+scores/**
+outputs/**
+defender_preds/**
+logs/**
+SynGhost
+BadActs
+__pycache__
+*.pyc
+poison_data/**/dirty
+poison_data/**/mix
+poison_data/**/clean
+poison_data/**/test-detect.csv
+
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+logs/
+
+# Virtual environments
+.venv
